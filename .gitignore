@@ -1,0 +1,6 @@
+backend/config.php
+backend/uploads/canhotos/*
+!backend/uploads/canhotos/.gitkeep
+frontend/dist/
+frontend/.env
+frontend/vite-dev*.log

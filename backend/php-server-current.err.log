@@ -1,0 +1,100 @@
+[Thu Jun 11 16:36:40 2026] PHP 8.0.30 Development Server (http://127.0.0.1:8081) started
+[Thu Jun 11 16:36:41 2026] 127.0.0.1:56031 Accepted
+[Thu Jun 11 16:36:41 2026] 127.0.0.1:56031 [401]: GET /api.php/me
+[Thu Jun 11 16:36:41 2026] 127.0.0.1:56031 Closing
+[Thu Jun 11 16:36:56 2026] 127.0.0.1:62762 Accepted
+[Thu Jun 11 16:36:56 2026] 127.0.0.1:62762 [401]: GET /api.php/me
+[Thu Jun 11 16:36:56 2026] 127.0.0.1:62762 Closing
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62765 Accepted
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62765 [200]: POST /api.php/auth/login
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62765 Closing
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62767 Accepted
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62767 [200]: GET /api.php/canhotos
+[Thu Jun 11 16:37:07 2026] 127.0.0.1:62767 Closing
+[Thu Jun 11 16:37:18 2026] 127.0.0.1:62772 Accepted
+[Thu Jun 11 16:37:18 2026] 127.0.0.1:62772 [200]: POST /api.php/auth/login
+[Thu Jun 11 16:37:18 2026] 127.0.0.1:62772 Closing
+[Thu Jun 11 16:37:18 2026] 127.0.0.1:62774 Accepted
+[Thu Jun 11 16:37:20 2026] 127.0.0.1:62774 [201]: POST /api.php/canhotos
+[Thu Jun 11 16:37:20 2026] 127.0.0.1:62774 Closing
+[Thu Jun 11 16:37:20 2026] 127.0.0.1:62781 Accepted
+[Thu Jun 11 16:37:20 2026] 127.0.0.1:62781 [200]: DELETE /api.php/canhotos/8
+[Thu Jun 11 16:37:20 2026] 127.0.0.1:62781 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:62279 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:62279 [204]: OPTIONS /api.php/auth/login
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:62279 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:55553 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:55553 [200]: POST /api.php/auth/login
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:55553 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:63839 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:63839 [204]: OPTIONS /api.php/canhotos
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:63839 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:56463 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:56463 [204]: OPTIONS /api.php/users
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:56463 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:52010 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:52010 [200]: GET /api.php/canhotos
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:52010 Closing
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:49725 Accepted
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:49725 [200]: GET /api.php/users
+[Thu Jun 11 16:41:40 2026] 127.0.0.1:49725 Closing
+[Thu Jun 11 16:42:04 2026] 127.0.0.1:53163 Accepted
+[Thu Jun 11 16:42:04 2026] 127.0.0.1:53163 [200]: GET /uploads/canhotos/20260605024735-65718e2ccb92.jpeg
+[Thu Jun 11 16:42:04 2026] 127.0.0.1:53163 Closing
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:62488 Accepted
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:62488 [204]: OPTIONS /api.php/auth/login
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:62488 Closing
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:59926 Accepted
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:59926 [401]: POST /api.php/auth/login
+[Thu Jun 11 16:46:08 2026] 127.0.0.1:59926 Closing
+[Thu Jun 11 16:46:10 2026] 127.0.0.1:53110 Accepted
+[Thu Jun 11 16:46:10 2026] 127.0.0.1:53110 [401]: POST /api.php/auth/login
+[Thu Jun 11 16:46:10 2026] 127.0.0.1:53110 Closing
+[Thu Jun 11 16:46:11 2026] 127.0.0.1:54546 Accepted
+[Thu Jun 11 16:46:11 2026] 127.0.0.1:54546 [401]: POST /api.php/auth/login
+[Thu Jun 11 16:46:11 2026] 127.0.0.1:54546 Closing
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:55378 Accepted
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:55378 [204]: OPTIONS /api.php/auth/login
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:55378 Closing
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:62642 Accepted
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:62642 [401]: POST /api.php/auth/login
+[Thu Jun 11 16:46:16 2026] 127.0.0.1:62642 Closing
+[Thu Jun 11 16:46:18 2026] 127.0.0.1:60733 Accepted
+[Thu Jun 11 16:46:18 2026] 127.0.0.1:60733 [401]: POST /api.php/auth/login
+[Thu Jun 11 16:46:18 2026] 127.0.0.1:60733 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58067 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58067 [204]: OPTIONS /api.php/auth/login
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58067 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:54581 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:54581 [200]: POST /api.php/auth/login
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:54581 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:52235 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:52235 [204]: OPTIONS /api.php/canhotos
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:52235 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:65369 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:65369 [204]: OPTIONS /api.php/users
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:65369 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58852 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58852 [200]: GET /api.php/canhotos
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:58852 Closing
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:55117 Accepted
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:55117 [200]: GET /api.php/users
+[Thu Jun 11 16:46:31 2026] 127.0.0.1:55117 Closing
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:64371 Accepted
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:64371 [204]: OPTIONS /api.php/canhotos/7/review
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:64371 Closing
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:56094 Accepted
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:56094 [200]: PUT /api.php/canhotos/7/review
+[Thu Jun 11 16:46:44 2026] 127.0.0.1:56094 Closing
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54350 Accepted
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54350 [204]: OPTIONS /api.php/canhotos
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54350 Closing
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54325 Accepted
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54325 [422]: POST /api.php/canhotos
+[Thu Jun 11 16:47:22 2026] 127.0.0.1:54325 Closing
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:65001 Accepted
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:65001 [204]: OPTIONS /api.php/canhotos
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:65001 Closing
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:56327 Accepted
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:56327 [422]: POST /api.php/canhotos
+[Thu Jun 11 16:47:34 2026] 127.0.0.1:56327 Closing
